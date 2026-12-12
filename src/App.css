@@ -22,12 +22,7 @@ body {
     gap: 25px;
 }
 
-.settings {
-    border: 0.5px solid rgb(55, 54, 54);
-    border-radius: 10px;
-    width:20%;
-     
-}
+
 
 .items {
     display:flex;
@@ -93,43 +88,16 @@ body {
     border-radius: 3%;
 }
 
-.filters {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px;
-    border-bottom: 0.1px solid rgb(55, 54, 54);
-    
-}
+
 
 p {
     margin:1px;
 }
 
-.prices {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 20px;
-    border-bottom: 0.1px solid rgb(55, 54, 54);
-}
 
-.brand {
-    display: flex;
-    flex-direction: column;
-    padding: 20px;
-    gap: 10px;
-    border-bottom: 0.1px solid rgb(55, 54, 54);
 
-}
 
-.brand-list {
-    padding:1px;
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    font-size: 14px;
-}
+
 
 .blackshoe {
     Width: 338px;
@@ -179,80 +147,5 @@ p {
     border-bottom-right-radius: 0px;
 }
 
-.size {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    padding:10px;
 
-}
-
-.size-bank {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 8px;
-    
-
-}
-
-.size-option {
-    height: 15px;
-    width: 30px;
-    padding: 10px;
-    border: 0.1px solid rgb(55, 54, 54);
-    border-radius: 5px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 20px;
-    
-}
-
-.size-sign {
-    margin-top: 20px;
-    margin-left: 20px;
-}
-
-.filters-btn-wrapper {
-    padding: 0 20px;
-}
-
-.clear-filters {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    /* margin ADDS to the specified widths. So we use padding on container*/
-    gap:15px;
-    width:100%;
-}
-
-button {
-    color: white;
-    background-color: black;
-    border: 0.1px solid rgb(55, 54, 54);
-    border-radius: 5px;
-    padding: 1px;
-/*padding-left:25px;
-    padding-right:25px;*/
-}
-
-button:hover {
-  background-color: #222;
-  border-color: #555;
-  cursor: pointer;
-  transition: all 0.5s ease;
-  scale: 1.1;
-}
-
-
-
-.size-option:hover {
-  background-color: #222;
-  border-color: #555;
-  cursor: pointer;
-  transition: all 0.5s ease;
-  scale: 1.1;
-}
 
