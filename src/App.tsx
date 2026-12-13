@@ -2,7 +2,8 @@
 import './App.css'
 import Header from './components/Header.tsx'
 import Settings from './components/Settings.tsx'
-import blackshoe from '@/assets/blackshoe.jpg'
+import ShoeItem from './components/ShoeItem.tsx'
+
 
 function App() {
 
@@ -18,10 +19,7 @@ function App() {
                 <button class="sorting">Sort by: Popularity</button>
             </div>
             <div class="shoes">
-                <div class="shoe-1">
-                    <img className="blackshoe" src={blackshoe}></img>
-                    <div class="bs-info">#</div>
-                </div>
+                <ShoeItem/>
                 <div class="shoe-2">
                     <img class="whiteshoe" src="assets/whiteshoe.jpg"></img>
                     <div class="ws-info">#</div>

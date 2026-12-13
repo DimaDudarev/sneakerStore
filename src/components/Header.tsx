@@ -5,15 +5,15 @@ function Header() {
   return (
     <>
      <header className={styles.header}>
-        <span class="logo"><i><span class="sneaker">SNEAKER</span>STORE</i></span>
-        <ul class="nav">
+        <span className={styles.logo}><i><span className={styles.sneaker}>SNEAKER</span>STORE</i></span>
+        <ul className={styles.nav}>
             <li>HOME</li>
-            <li class="active">CATALOG</li>
+            <li className={styles.active}>CATALOG</li>
             <li>MEN</li>
             <li>WOMEN</li>
-            <li class="sale">SALE</li>
+            <li className={styles.sale}>SALE</li>
         </ul>
-        <div class="upper-buttons">
+        <div className={styles.upperButtons}>
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
             <circle cx="11" cy="11" r="7" stroke="white" stroke-width="1.8"/>
             <path d="M16.5 16.5L21 21" stroke="white" stroke-width="1.8" stroke-linecap="round"/>

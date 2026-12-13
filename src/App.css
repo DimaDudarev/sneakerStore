@@ -45,12 +45,7 @@ body {
     margin-top:15px;
 }
 
-.shoe-1 {
-    Width: 338px;
-    Height: 300px;
-    border:0.05px solid rgb(55, 54, 54);
-    border-radius: 3%;
-}
+
 
 .shoe-2 {
     Width: 338px;
@@ -99,13 +94,7 @@ p {
 
 
 
-.blackshoe {
-    Width: 338px;
-    Height: 230px;
-    border-radius: inherit;
-    border-bottom-left-radius:0px ;
-    border-bottom-right-radius: 0px;
-}
+
 
 .whiteshoe {
     Width: 338px;

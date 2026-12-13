@@ -1,0 +1,14 @@
+.shoeItem {
+    Width: 338px;
+    Height: 300px;
+    border:0.05px solid rgb(55, 54, 54);
+    border-radius: 3%;
+}
+
+.blackShoe {
+    Width: 338px;
+    Height: 230px;
+    border-radius: inherit;
+    border-bottom-left-radius:0px ;
+    border-bottom-right-radius: 0px;
+} 
