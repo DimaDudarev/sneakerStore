@@ -1,7 +1,8 @@
 
 import './App.css'
-import Header from './components/header.tsx'
+import Header from './components/Header.tsx'
 import Settings from './components/Settings.tsx'
+import blackshoe from '@/assets/blackshoe.jpg'
 
 function App() {
 
@@ -18,7 +19,7 @@ function App() {
             </div>
             <div class="shoes">
                 <div class="shoe-1">
-                    <img class="blackshoe" src="@/assets/blackshoe.jpg"></img>
+                    <img className="blackshoe" src={blackshoe}></img>
                     <div class="bs-info">#</div>
                 </div>
                 <div class="shoe-2">
