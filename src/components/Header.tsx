@@ -1,5 +1,5 @@
 import styles from './Header.module.css'
-
+import { IconSearch } from '@/icons/IconsSearch.tsx'
 function Header() {
 
   return (
@@ -14,10 +14,7 @@ function Header() {
             <li className={styles.sale}>SALE</li>
         </ul>
         <div className={styles.upperButtons}>
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-            <circle cx="11" cy="11" r="7" stroke="white" stroke-width="1.8"/>
-            <path d="M16.5 16.5L21 21" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
-            </svg>
+            <IconSearch className={styles.searchIcon} width={22} height={22} />
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
             <circle cx="12" cy="8" r="4" stroke="white" stroke-width="1.8"/>
             <path d="M4 20c0-3.5 3.5-6 8-6s8 2.5 8 6" stroke="white" stroke-width="1.8" stroke-linecap="round"/>

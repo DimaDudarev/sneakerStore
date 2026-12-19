@@ -38,8 +38,7 @@ const textContent5 = "# Nike Air Max 275 React ENG";
                 <ShoeItem pictureSource={blueshoe} textContent={textContent5} />
             </div>
         </div>
-    </div>
-       
+    </div>   
 
       
     </>
