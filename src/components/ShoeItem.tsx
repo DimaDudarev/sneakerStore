@@ -1,16 +1,19 @@
-import styles from './ShoeItem.module.css'
-import blackshoe from '@/assets/blackshoe.jpg'
+import styles from './ShoeItem.module.css';
 
-function ShoeItem() {
-
-  return (
-
-    <div className={styles.shoeItem}>
-        <img className={styles.blackShoe} src={blackshoe}></img>
-        <div className={styles.bsInfo}>#</div>
-    </div>
-
- )
+interface ShoeItemProps {
+    /** Источник изображения. */
+    pictureSource: string;
+    /** Дополнительный класс. */
+    textContent: string;
 }
 
-export default ShoeItem
+export function ShoeItem(
+    { pictureSource, textContent }
+    : ShoeItemProps) {
+    return (
+     <div className={styles.shoeItem}>
+        <img className={styles.blackShoe} src={pictureSource}></img>
+        <div className={styles.bsInfo}>{textContent}</div>
+    </div>
+    )
+}
